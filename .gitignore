@@ -1,0 +1,13 @@
+/build*/
+/dist/
+/dlss-sdk/
+/ngx-logs/
+/captures/
+/frame-traces/
+/SyberiaShaderHunter-*/
+*.log
+*.pid
+*.present
+*.pdb
+*.dmp
+*.user
